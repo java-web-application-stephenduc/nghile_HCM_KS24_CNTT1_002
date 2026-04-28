@@ -1,0 +1,150 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: Arial, sans-serif;
+	background-color: #f6f7fb;
+	color: #1f2937;
+}
+
+.page {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+.container {
+	width: min(1100px, 92%);
+	margin: 0 auto;
+	padding: 20px 0;
+}
+
+.header,
+.footer {
+	background: #0f172a;
+	color: #fff;
+}
+
+.header .container,
+.footer .container {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.nav a {
+	color: #fff;
+	margin-left: 12px;
+	text-decoration: none;
+}
+
+.content {
+	flex: 1;
+}
+
+.page-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 16px;
+}
+
+.button {
+	display: inline-block;
+	padding: 8px 14px;
+	border-radius: 6px;
+	border: 1px solid #cbd5f5;
+	background: #fff;
+	color: #1f2937;
+	text-decoration: none;
+	cursor: pointer;
+	font-size: 14px;
+}
+
+.button.primary {
+	background: #2563eb;
+	color: #fff;
+	border-color: #2563eb;
+}
+
+.button.danger {
+	background: #ef4444;
+	color: #fff;
+	border-color: #ef4444;
+}
+
+.search-form {
+	display: flex;
+	gap: 12px;
+	margin-bottom: 16px;
+}
+
+.search-form input[type="text"] {
+	flex: 1;
+	padding: 8px 10px;
+	border-radius: 6px;
+	border: 1px solid #cbd5f5;
+}
+
+.data-table {
+	width: 100%;
+	border-collapse: collapse;
+	background: #fff;
+	border-radius: 8px;
+	overflow: hidden;
+}
+
+.data-table th,
+.data-table td {
+	padding: 12px 14px;
+	border-bottom: 1px solid #e2e8f0;
+	text-align: left;
+}
+
+.data-table th a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.data-table .empty {
+	text-align: center;
+	padding: 20px;
+}
+
+.inline-form {
+	display: inline-block;
+	margin-left: 6px;
+}
+
+.form {
+	background: #fff;
+	padding: 20px;
+	border-radius: 8px;
+	max-width: 560px;
+}
+
+.form-group {
+	margin-bottom: 14px;
+	display: flex;
+	flex-direction: column;
+}
+
+.form-group input {
+	padding: 8px 10px;
+	border-radius: 6px;
+	border: 1px solid #cbd5f5;
+}
+
+.form-actions {
+	display: flex;
+	gap: 12px;
+}
+
+.error {
+	color: #ef4444;
+	font-size: 13px;
+	margin-top: 4px;
+}
+

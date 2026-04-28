@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+    <meta charset="UTF-8">
+    <title>Library Management</title>
+    <link rel="stylesheet" th:href="@{/resource/css/style.css}">
+</head>
+<body>
+<div class="page">
+    <div th:replace="layout/fragment/header :: header"></div>
+    <main class="content" layout:fragment="content">
+        <!-- content from view -->
+    </main>
+    <div th:replace="layout/fragment/footer :: footer"></div>
+</div>
+</body>
+</html>

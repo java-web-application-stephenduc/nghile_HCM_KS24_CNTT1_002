@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layout/main-layout}">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Form</title>
+</head>
+<body>
+<section layout:fragment="content" class="container">
+    <h2 th:text="${formTitle}">Book Form</h2>
+    <form class="form" th:action="${formAction}" th:object="${book}" method="post">
+        <input type="hidden" th:field="*{id}">
+
+        <div class="form-group">
+            <label for="title">Title</label>
+            <input id="title" type="text" th:field="*{title}" placeholder="Book title">
+            <div class="error" th:if="${#fields.hasErrors('title')}" th:errors="*{title}"></div>
+        </div>
+
+        <div class="form-group">
+            <label for="author">Author</label>
+            <input id="author" type="text" th:field="*{author}" placeholder="Author">
+            <div class="error" th:if="${#fields.hasErrors('author')}" th:errors="*{author}"></div>
+        </div>
+
+        <div class="form-group">
+            <label for="isbn">ISBN</label>
+            <input id="isbn" type="text" th:field="*{isbn}" placeholder="ISBN">
+            <div class="error" th:if="${#fields.hasErrors('isbn')}" th:errors="*{isbn}"></div>
+        </div>
+
+        <div class="form-group">
+            <label for="publicationYear">Publication Year</label>
+            <input id="publicationYear" type="number" min="0" th:field="*{publicationYear}" placeholder="2024">
+            <div class="error" th:if="${#fields.hasErrors('publicationYear')}" th:errors="*{publicationYear}"></div>
+        </div>
+
+        <div class="form-group">
+            <label for="price">Price</label>
+            <input id="price" type="number" step="0.01" min="0" th:field="*{price}" placeholder="10.00">
+            <div class="error" th:if="${#fields.hasErrors('price')}" th:errors="*{price}"></div>
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" class="button primary">Save</button>
+            <a class="button" th:href="@{/books}">Cancel</a>
+        </div>
+    </form>
+</section>
+</body>
+</html>
